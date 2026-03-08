@@ -1,5 +1,3 @@
-# Contexto del Proyecto
-
 ## Marketplace de Orquídeas
 
 ------------------------------------------------------
