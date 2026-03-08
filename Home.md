@@ -4,7 +4,7 @@ Welcome to the Marketplace_Orquideas wiki!
 
 ## Marketplace de Orquídeas
 
-### Desarrolladores del Proyecto:
+### Equipo de Desarrollo:
 
 | Nombre | Código | Correo |
 |--------|--------|--------|
