@@ -1,5 +1,5 @@
 ## Contexto del proyecto
-[Contexto del proyecto](Contexto del proyecto)
+[Contexto del proyecto](Contexto del Proyecto)
 
 ----------------
 ## Stakeholders del proyecto
