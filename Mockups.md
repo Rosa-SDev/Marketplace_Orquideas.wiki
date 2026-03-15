@@ -1,5 +1,5 @@
 ## Página inicio
-![paginaInicio](https://github.com/user-attachments/assets/d2ad24e7-cbc5-40e3-a835-3e7c25f1f5ac)
+![paginaPrincipal](https://github.com/user-attachments/assets/d85f7c96-1435-43fe-ab8e-4c5a5027c1d3)
 
 ## Detalles Orquídea
 ![detallesOrquidea](https://github.com/user-attachments/assets/8fc646da-b609-4fdd-a977-871e7b8e1963)
