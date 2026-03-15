@@ -6,6 +6,16 @@
 ## Stakeholders del proyecto
 [Stakeholders](Stakeholders)
 
+----------------
+## Diagramas
+[Diagrama Clases](Diagrama-Clases)
+
+[Diagrama Secuencias](Diagrama-Secuencias)
+
+[Diagrama Entidad-Relación](Diagrama-Entidad-Relacion)
+
+[Diagrama Casos de Uso](Diagrama-Casos-de-Uso)
+
 -----------------
 ## Listado Historias de Usuario
 [Historias de Usuario](Historias-de-Usuario)
