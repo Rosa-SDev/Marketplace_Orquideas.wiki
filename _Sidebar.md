@@ -1,3 +1,4 @@
+----------------
 ## Contexto del proyecto
 [Contexto del proyecto](Contexto-del-Proyecto)
 
@@ -12,3 +13,13 @@
 -----------------
 ## Mockups
 [Mockups](Mockups)
+
+-----------------
+
+## Estimación de costos
+[Estimación de costos](Estimación-de-costos)
+
+-----------------
+## Herramientas que se utilizarán
+[Herramientas](Herramientas)
+-----------------
