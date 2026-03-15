@@ -16,6 +16,8 @@
 
 [Diagrama Casos de Uso](Diagrama-Casos-de-Uso)
 
+[User Flow](User-Flow)
+
 -----------------
 ## Listado Historias de Usuario
 [Historias de Usuario](Historias-de-Usuario)
