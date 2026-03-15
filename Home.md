@@ -1,4 +1,4 @@
-Welcome to the Marketplace_Orquideas wiki!
+Welcome to the Marketplace Orquideas wiki!
 
 # Proyecto de Curso de Ingeniería de Software
 
