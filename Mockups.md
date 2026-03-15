@@ -1,0 +1,20 @@
+## Página inicio
+![paginaInicio](https://github.com/user-attachments/assets/d2ad24e7-cbc5-40e3-a835-3e7c25f1f5ac)
+
+## Detalles Orquidea
+![detallesOrquidea](https://github.com/user-attachments/assets/8fc646da-b609-4fdd-a977-871e7b8e1963)
+
+## Iniciar sesión
+![inicarSesion](https://github.com/user-attachments/assets/4cbd5b90-97e5-47c2-a332-8fe15380f4e5)
+
+## Carrito
+![carrito](https://github.com/user-attachments/assets/ff5fb527-db23-43a9-a1bf-03686d8bf9c2)
+
+## Dirección envío / finalizar compra
+![direccionEnvio](https://github.com/user-attachments/assets/b8ca71d1-9673-41db-91ed-eca65fdc6e21)
+
+## Cuidados orquídea
+![cuidadosOrquidea](https://github.com/user-attachments/assets/5508e15c-b5d7-4a9b-a717-624b2ee249e9)
+
+## Vista administrador
+![vistaAdmin](https://github.com/user-attachments/assets/3eea5241-7980-4d14-9ba5-c5a2159df958)
