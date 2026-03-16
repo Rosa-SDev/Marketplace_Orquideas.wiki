@@ -1,0 +1,1 @@
+[Diagrama de Casos de Uso](https://mermaid.ai/d/e652a749-f672-4ce3-a7d8-bdbf69d980a2)
