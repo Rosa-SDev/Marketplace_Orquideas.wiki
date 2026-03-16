@@ -1,17 +1,13 @@
-# Estimación de Costos
-
 ## Recursos Humanos
-
-Dado que el proyecto es de carácter **académico**, todos los integrantes del equipo participan de forma voluntaria como parte del curso de Ingeniería de Software. Por lo tanto, no se generan costos por concepto de honorarios.
 
 | Rol | Responsable | Costo |
 |---|---|---|
-| Desarrollador Back-end | Juan Sebastián Gallego Villamil | $ 0 |
-| Desarrolladora Front-end | Rosa Isabel Peña Yagüe | $ 0 |
-| Scrum Master / Desarrollador | Daniel Esteban Guzmán Rodríguez | $ 0 |
-| QA / Desarrollador Full Stack | Matthew Habib Corzo | $ 0 |
+| Desarrollador Back-end | Juan Sebastián Gallego Villamil | $ 4.000 |
+| Desarrolladora Back-end | Rosa Isabel Peña Yagüe | $ 4.000 |
+| Diseñador Gráfico | Daniel Esteban Guzmán Rodríguez | $ 2.000 |
+| Desarrollador Front End | Matthew Habib Corzo | $ 4.000 |
 
-**Total Recursos Humanos: $ 0**
+**Total Recursos Humanos: $ **14.000
 
 ---
 
