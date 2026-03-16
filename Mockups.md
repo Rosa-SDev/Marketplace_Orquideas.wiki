@@ -21,4 +21,4 @@
 
 ## Flujo de la página
 ### Vista usuario
-![flujoUsuario](https://github.com/user-attachments/assets/119d7bca-1e80-4b85-a371-211290da109f)
+![flujoUsuario](https://github.com/user-attachments/assets/f778fc36-9df2-4250-9ca9-e6f0dbf4b811)
