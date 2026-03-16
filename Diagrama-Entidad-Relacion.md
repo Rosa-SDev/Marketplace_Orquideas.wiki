@@ -1,0 +1,1 @@
+[Diagrama de Entidad - Relación](https://mermaid.ai/d/0d171227-6327-417a-a6f6-aca6f3c71339)
