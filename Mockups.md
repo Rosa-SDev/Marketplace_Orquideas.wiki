@@ -20,4 +20,5 @@
 ![vistaAdmin](https://github.com/user-attachments/assets/3eea5241-7980-4d14-9ba5-c5a2159df958)
 
 ## Flujo de la página
+### Vista usuario
 ![flujoUsuario](https://github.com/user-attachments/assets/119d7bca-1e80-4b85-a371-211290da109f)
