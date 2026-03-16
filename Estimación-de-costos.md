@@ -2,12 +2,12 @@
 
 | Rol | Responsable | Costo |
 |---|---|---|
-| Desarrollador Back-end | Juan Sebastián Gallego Villamil | $ 4.000 |
-| Desarrolladora Back-end | Rosa Isabel Peña Yagüe | $ 4.000 |
-| Diseñador Gráfico | Daniel Esteban Guzmán Rodríguez | $ 2.000 |
-| Desarrollador Front End | Matthew Habib Corzo | $ 4.000 |
+| Desarrollador Back-end | Juan Sebastián Gallego Villamil | $ 0 |
+| Desarrolladora Back-end | Rosa Isabel Peña Yagüe | $ 0 |
+| Diseñador Gráfico | Daniel Esteban Guzmán Rodríguez | $ 0 |
+| Desarrollador Front End | Matthew Habib Corzo | $ 0 |
 
-**Total Recursos Humanos: $ **14.000
+**Total Recursos Humanos: $ 0**
 
 ---
 
