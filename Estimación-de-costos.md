@@ -17,8 +17,8 @@
 
 | Herramienta | Uso | Costo Estimado |
 |---|---|---|
-| **Railway** | Despliegue del back-end (Spring Boot) | $ 0 – $ 20.000/mes *(Se usará la capa gratuita)* |
-| **Aiven** | Base de datos PostgreSQL en la nube | $ 0 – $ 20.000/mes *(Se usará la capa gratuita)* |
+| **Railway** | Despliegue del back-end (Spring Boot) | $ 0 *(Se usará la capa gratuita)* |
+| **Aiven** | Base de datos PostgreSQL en la nube | $ 0 *(Se usará la capa gratuita)* |
 
 ### Inteligencia Artificial y Productividad
 
@@ -31,7 +31,7 @@
 | Herramienta | Uso | Costo Estimado |
 |---|---|---|
 | **Google OAuth** | Autenticación de usuarios con cuenta de Google | $ 0 *(Gratuito)* |
-| **Wompi** | Pasarela de pagos (PSE, tarjeta crédito/débito) | $ 0 *(Gratuito para integración; cobra comisión por transacción)* |
+| **Wompi** | Pasarela de pagos (PSE, tarjeta de crédito/débito) | $ 0 *(Gratuito para integración; cobra comisión por transacción)* |
 | **WhatsApp Business** | Canal de contacto directo con el cliente | $ 0 *(Gratuito)* |
 
 ### Desarrollo y Control de Versiones
@@ -41,20 +41,18 @@
 | **GitHub** | Control de versiones, wiki del proyecto y gestión de issues | $ 0 *(Plan gratuito)* |
 | **Postman** | Pruebas de endpoints de la API REST | $ 0 *(Plan gratuito)* |
 | **Figma** | Diseño de prototipos y wireframes de la UI | $ 0 *(Plan gratuito para equipos educativos)* |
-| **IntelliJ IDEA / VS Code** | IDEs para desarrollo back-end y front-end | $ 0 *(Licencia estudiantil / gratuito)* |
+| **Mermaid** | Diseño y documentación de diagramas (arquitectura, flujos, BD) | $ 1.500.000/mes *(Plan Plus)* |
 
 ---
 
-**Total Infraestructura y Herramientas: $ 80.000 – $ 120.000 / mes**
+**Total Infraestructura y Herramientas: $ 1.500.000 / mes**
 
 ---
 
 ## Resumen General
 
-| Categoría | Costo Mínimo / mes | Costo Máximo / mes |
-|---|---|---|
-| Recursos Humanos | $ 0 | $ 0 |
-| Infraestructura y Herramientas | $ 80.000 | $ 120.000 |
-| **Total** | **$ 80.000** | **$ 120.000** |
-
-> **Nota:** El rango variable en Railway y Aiven depende del consumo real de recursos durante el desarrollo. Si el tráfico y las operaciones se mantienen dentro de los límites de la capa gratuita, el costo total del proyecto se aproxima a **$ 80.000/mes** (únicamente ChatGPT Plus).
+| Categoría | Costo / mes |
+|---|---|
+| Recursos Humanos | $ 0 |
+| Infraestructura y Herramientas | $ 1.580.000 |
+| **Total** | **$ 1.580.000** |
