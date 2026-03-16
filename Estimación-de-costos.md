@@ -45,7 +45,7 @@
 
 ---
 
-**Total Infraestructura y Herramientas: $ 1.500.000 / mes**
+**Total Infraestructura y Herramientas: $ 1.580.000 / mes**
 
 ---
 
