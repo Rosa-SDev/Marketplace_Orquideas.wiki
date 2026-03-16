@@ -16,5 +16,9 @@
 ## Cuidados orquídea
 ![cuidadosOrquidea](https://github.com/user-attachments/assets/5508e15c-b5d7-4a9b-a717-624b2ee249e9)
 
+<img width="1536" height="1024" alt="Detalles orquidea" src="https://github.com/user-attachments/assets/a92ea1bf-c56d-45c3-97bf-c2e560db3051" />
+
+
+
 ## Vista administrador
 ![vistaAdmin](https://github.com/user-attachments/assets/3eea5241-7980-4d14-9ba5-c5a2159df958)
