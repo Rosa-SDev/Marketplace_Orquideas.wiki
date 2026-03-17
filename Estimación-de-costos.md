@@ -4,7 +4,7 @@
 |---|---|---|
 | Desarrollador Back-end | Juan Sebastián Gallego Villamil | $ 0 |
 | Desarrolladora Back-end | Rosa Isabel Peña Yagüe | $ 0 |
-| Diseñador Gráfico | Daniel Esteban Guzmán Rodríguez | $ 0 |
+| Dessarrollador full stack | Daniel Esteban Guzmán Rodríguez | $ 0 |
 | Desarrollador Front-end | Matthew Habib Corzo | $ 0 |
 
 **Total Recursos Humanos: $ 0**
