@@ -12,7 +12,7 @@ Los clientes interesados no tienen un lugar centralizado donde consultar el cat�
 
 ## Relevancia
 
-El mercado de plantas ornamentales, y especialmente de orquídeas, ha crecido significativamente en los últimos años impulsado por tendencias de decoración del hogar y bienestar. Sin embargo, los pequeños emprendimientos florales no siempre cuentan con los recursos ni los conocimientos para establecer una presencia digital efectiva. Desarrollar una plataforma de e-commerce especializada representa una oportunidad real para formalizar  el negocio, ampliar el alcance de clientes y diferenciarse de la competencia mediante contenido educativo de valor.
+El mercado de plantas ornamentales, y especialmente de orquídeas, ha crecido significativamente en los últimos años impulsado por tendencias de decoración del hogar y bienestar. Sin embargo, los pequeños emprendimientos florales no siempre cuentan con los recursos ni los conocimientos para establecer una presencia digital efectiva. Desarrollar una plataforma de marketplace especializada representa una oportunidad real para formalizar  el negocio, ampliar el alcance de clientes y diferenciarse de la competencia mediante contenido educativo de valor.
 
 ----------------------------------------------------
 
