@@ -1,5 +1,3 @@
-# Gestión de Riesgos
-
 Esta página documenta el análisis de riesgos del proyecto **Marketplace de Orquídeas**, correspondiente a los criterios de Calidad. Reúne la identificación, valoración y plan de mitigación de los eventos que pueden afectar el alcance, el cronograma o la calidad del producto.
 
 
