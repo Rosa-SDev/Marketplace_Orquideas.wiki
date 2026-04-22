@@ -33,6 +33,11 @@
 
 -----------------
 
+## Gestión de riesgos
+[Gestión de riesgos](Gestión-de-riesgos)
+
+-----------------
+
 ## Herramientas que se utilizarán
 [Herramientas](Herramientas)
 
